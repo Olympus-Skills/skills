@@ -1,0 +1,6 @@
+[submodule "jacard-copper-core-skill"]
+	path = jacard-copper-core-skill
+	url = https://github.com/Olympus-Skills/jacard-copper-core-skill.git
+[submodule "jacard-deep-copper-skill"]
+	path = jacard-deep-copper-skill
+	url = https://github.com/Olympus-Skills/jacard-deep-copper-skill.git
